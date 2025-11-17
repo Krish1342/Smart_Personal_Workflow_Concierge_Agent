@@ -1,0 +1,24 @@
+# Global ignores
+**/.DS_Store
+**/Thumbs.db
+__pycache__/
+*.pyc
+
+# Environment files
+**/.env
+**/.env.local
+
+# Node
+smart-concierge/frontend/node_modules/
+smart-concierge/frontend/dist/
+
+# Python venv
+smart-concierge/backend/venv/
+
+# SQLite databases
+smart-concierge/backend/app/*.db
+smart-concierge/backend/app/concierge.db
+
+# Logs
+logs/
+*.log
